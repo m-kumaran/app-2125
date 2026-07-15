@@ -1,0 +1,12 @@
+.DS_Store
+build
+out
+kotlin-store
+*.iml
+/*.ipr
+.idea/
+.vscode/
+.gradle
+.kotlin
+site/*.hprof
+local.properties

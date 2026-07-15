@@ -1,0 +1,14 @@
+site:
+  title: "app-2125"
+
+server:
+  files:
+    dev:
+      contentRoot: "build/processedResources/js/main/public"
+      script: "build/kotlin-webpack/js/developmentExecutable/app-2125.js"
+      api: "build/libs/ems-web.jar"
+    prod:
+      script: "build/kotlin-webpack/js/productionExecutable/app-2125.js"
+      siteRoot: ".kobweb/site"
+
+  port: 9000
