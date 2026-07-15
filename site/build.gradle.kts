@@ -38,11 +38,6 @@ plugins {
 group = "com.ems.web"
 version = "1.0-SNAPSHOT"
 
-val apiUrl = "http://192.168.0.122:8080"
-
-println("**************************")
-println(apiUrl)
-
 kobweb {
     app {
         export {

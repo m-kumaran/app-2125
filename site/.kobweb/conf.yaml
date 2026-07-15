@@ -6,7 +6,7 @@ server:
     dev:
       contentRoot: "build/processedResources/js/main/public"
       script: "build/kotlin-webpack/js/developmentExecutable/app-2125.js"
-      api: "build/libs/ems-web.jar"
+      api: "build/libs/app-2125.jar"
     prod:
       script: "build/kotlin-webpack/js/productionExecutable/app-2125.js"
       siteRoot: ".kobweb/site"
